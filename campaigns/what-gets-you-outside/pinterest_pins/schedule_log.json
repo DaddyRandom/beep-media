@@ -1,0 +1,228 @@
+{
+  "created_at": "2026-12-06T08:40-06:00",
+  "platform": "pinterest",
+  "scheduler": "Zernio",
+  "account": {
+    "name": "Beepdetectorist",
+    "id": "6adda3c57e41f3f48277e236"
+  },
+  "board": {
+    "name": "BEEP APPAREL",
+    "id": "327988854052186539"
+  },
+  "timezone": "America/Chicago",
+  "status": "published",
+  "notes": "All 12 Dashery product pages returned HTTP 200 with no redirect (canonical URLs stayed /products/{id}). No existing Zernio pins matched these designs. Pin images are the approved studio mockups on a 1000x1500 canvas with the studio backdrop extended. Copy uses the outdoor-adventure angle, asks What gets you outside?, and includes #WhatGetsYouOutside plus outdoor and metal detecting hashtags. Links say Dashery only. No listings were skipped.",
+  "skipped": [],
+  "drive_folder": {
+    "name": "What Gets You Outside Campaign",
+    "id": "1Siu2fRuny7H0CyvpbXvuGNEJCWGm5uuh",
+    "link": "https://drive.google.com/drive/folders/1Siu2fRuny7H0CyvpbXvuGNEJCWGm5uuh"
+  },
+  "pins": [
+    {
+      "id": "103152420",
+      "name": "What Gets You Outside",
+      "title": "What Gets You Outside Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573b1d2dfa816ef630e7d",
+      "pinterest_pin_id": "327988785385537680",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537680/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152420",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152420_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567940886_1b889641f84903c6_103152420_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152420_w1_what_gets_you_outside_dark_on_black.png",
+      "published_ct": "2026-12-06 8:39 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152457",
+      "name": "What Gets You Outside - Light",
+      "title": "What Gets You Outside Light Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573b25de248868ce25516",
+      "pinterest_pin_id": "327988785385537681",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537681/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152457",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152457_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567941239_bbbe2ff4b560ff19_103152457_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152457_w1_what_gets_you_outside_light_on_white.png",
+      "published_ct": "2026-12-06 8:39 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152499",
+      "name": "Out Here For The Adventure",
+      "title": "Out Here For The Adventure Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573b45de248868ce25524",
+      "pinterest_pin_id": "327988785385537682",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537682/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152499",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152499_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567941552_66d449e8251f1176_103152499_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152499_w2_out_here_for_the_adventure_dark_on_black.png",
+      "published_ct": "2026-12-06 8:39 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152524",
+      "name": "Out Here For The Adventure - Light",
+      "title": "Out Here For The Adventure Light Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573b5df35c0006d3f961f",
+      "pinterest_pin_id": "327988785385537683",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537683/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152524",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152524_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567941793_7523eab9ac97dba5_103152524_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152524_w2_out_here_for_the_adventure_light_on_white.png",
+      "published_ct": "2026-12-06 8:39 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152557",
+      "name": "Sun's Up Coil's Down",
+      "title": "Sun's Up Coil's Down Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573c0df35c0006d3f9649",
+      "pinterest_pin_id": "327988785385537685",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537685/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152557",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152557_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567942016_f45c0cda09452244_103152557_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152557_w3_suns_up_coils_down_dark_on_black.png",
+      "published_ct": "2026-12-06 8:40 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152588",
+      "name": "Sun's Up Coil's Down - Light",
+      "title": "Sun's Up Coil's Down Light Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573c15d42b9205445facf",
+      "pinterest_pin_id": "327988785385537686",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537686/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152588",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152588_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567942369_186204f49fc82390_103152588_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152588_w3_suns_up_coils_down_light_on_white.png",
+      "published_ct": "2026-12-06 8:40 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152631",
+      "name": "Less Screen Time More Scan Time",
+      "title": "Less Screen Time More Scan Time Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573c30cb21c4560aa92d9",
+      "pinterest_pin_id": "327988785385537687",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537687/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152631",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152631_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567942950_b6e997e44f79cd99_103152631_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152631_w4_less_screen_more_scan_dark_on_black.png",
+      "published_ct": "2026-12-06 8:40 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152667",
+      "name": "Less Screen Time More Scan Time - Light",
+      "title": "Less Screen Time More Scan Time Light Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573c5df35c0006d3f967c",
+      "pinterest_pin_id": "327988785385537688",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537688/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152667",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152667_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567943451_f54b28c6d2c4ab31_103152667_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152667_w4_less_screen_more_scan_light_on_white.png",
+      "published_ct": "2026-12-06 8:40 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152720",
+      "name": "Every Beep Is An Adventure",
+      "title": "Every Beep Is An Adventure Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573d45d42b9205445fb38",
+      "pinterest_pin_id": "327988785385537691",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537691/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152720",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152720_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567944583_a9672e3a1d2bd5c6_103152720_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152720_w5_every_beep_is_an_adventure_dark_on_black.png",
+      "published_ct": "2026-12-06 8:40 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152753",
+      "name": "Every Beep Is An Adventure - Light",
+      "title": "Every Beep Is An Adventure Light Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573dd73badb660e03f4b5",
+      "pinterest_pin_id": "327988785385537695",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537695/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152753",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152753_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567944718_d3aee07923db921d_103152753_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152753_w5_every_beep_is_an_adventure_light_on_white.png",
+      "published_ct": "2026-12-06 8:40 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152801",
+      "name": "Coffee Then Coil",
+      "title": "Coffee Then Coil Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573d9cbc53b37e417e149",
+      "pinterest_pin_id": "327988785385537692",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537692/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152801",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152801_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567944730_27020c74fd974dd9_103152801_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152801_w6_coffee_then_coil_dark_on_black.png",
+      "published_ct": "2026-12-06 8:40 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    },
+    {
+      "id": "103152833",
+      "name": "Coffee Then Coil - Light",
+      "title": "Coffee Then Coil Light Tee | BEEP Outdoor Adventure",
+      "status": "published",
+      "zernio_post_id": "6b1573db497d0dfcf59ebea8",
+      "pinterest_pin_id": "327988785385537694",
+      "pin_url": "https://www.pinterest.com/pin/327988785385537694/",
+      "dashery_link": "https://beepdetecting.dashery.com/products/103152833",
+      "image": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/103152833_pin_1000x1500.jpg",
+      "hosted": "https://media.zernio.com/media/1796567944917_c74ae50203337558_103152833_pin_1000x1500.jpg",
+      "source_mockup": "/workspace/BEEP_designs/what_gets_you_outside_2026-12-06/pinterest_pins/source_mockups/103152833_w6_coffee_then_coil_light_on_white.png",
+      "published_ct": "2026-12-06 8:40 AM CT",
+      "url_verification": {
+        "curl": "HTTP 200, no redirect, title matched listing"
+      }
+    }
+  ]
+}
