@@ -20,11 +20,21 @@ v2 adds a scannable QR for `https://beepdetecting.dashery.com` (navy modules on 
 
 How to edit is the same as v1: cut any old logo-only bumper, crossfade about 0.4 s into the 3.0 s card, and hold. Prefer the silent v2 file if Abrams records "Shirt's linked in bio" himself.
 
+
+## 4:5 feed post
+
+Abrams approved the v2 card, then asked for it as a regular Instagram and Facebook feed image, not a profile banner.
+
+`endcard_feed_post_1080x1350.jpg` and `endcard_feed_post_1080x1350.png` are a 1080×1350 (4:5) still built from the v2 assets: navy field, gold boxed BEEP logo, live BEEP Yeah tee, 360 px store QR, bold **SCAN TO SHOP** and **SHIRT'S LINKED IN BIO**, and `beepdetecting.dashery.com`. The QR decodes to `https://beepdetecting.dashery.com` from the PNG, the JPEG, and a crop (zbarimg and OpenCV).
+
+Posted via Buffer as a share-now image post on December 7, 2026, to Instagram @beepdetecting and the BEEP Facebook Page.
+
+
 ---
 
 Reusable 3.0-second end card for every Reel, Short, and Facebook Reel. One clear next step, on screen and out loud.
 
-Nothing in this folder has been posted, scheduled, or uploaded. Awaiting Abrams's approval.
+Abrams approved the v2 end card on December 6, 2026. On December 7 he asked for it as a regular feed image post (not a profile banner). That 4:5 still is `endcard_feed_post_1080x1350.jpg` (and the matching PNG). v1 and v2 9:16 files were not overwritten.
 
 ## The line
 

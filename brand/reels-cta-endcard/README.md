@@ -18,6 +18,13 @@ Navy modules on cream, error correction H, quiet zone, no logo in the center. 36
 - `overlay/endcard_cta_overlay_v2.png` and `endcard_cta_overlay_frames_v2.zip` (90 PNG frames).
 - `sample/short_01_dig_sift_washington_quarter_cta_v2.mp4` — Nov 2 short with the v2 card (original left untouched).
 
+
+## 4:5 feed post
+
+On December 7, 2026, Abrams asked for the v2 card as a regular Instagram and Facebook feed image, not a profile banner.
+
+- `endcard_feed_post_1080x1350.jpg` / `endcard_feed_post_1080x1350.png` — 1080×1350 still of the v2 card with a 360 px store QR. Decodes to `https://beepdetecting.dashery.com` (zbarimg and OpenCV).
+
 ## v1 (kept)
 
 Same bumper without the QR: `endcard_cta_3s.mp4`, `endcard_cta_3s_silent.mp4`, `endcard_cta_1080x1920.png`, `overlay/endcard_cta_overlay_3s.mov`, and the v1 sample / overlay frames zip.
